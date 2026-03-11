@@ -1,0 +1,75 @@
+.education-section {
+  background: var(--bg);
+}
+
+.education__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 32px;
+}
+
+.degree-card {
+  padding: 32px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.degree-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.degree-card__logo {
+  font-size: 32px;
+  line-height: 1;
+  background: rgba(255, 255, 255, 0.05);
+  width: 64px;
+  height: 64px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+.light .degree-card__logo {
+  background: rgba(0,0,0,0.03);
+}
+
+.degree-card__year {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--muted);
+  background: rgba(255, 255, 255, 0.05);
+  padding: 4px 10px;
+  border-radius: 100px;
+  white-space: nowrap;
+}
+
+.light .degree-card__year {
+  background: rgba(0,0,0,0.05);
+}
+
+.degree-card__title {
+  font-family: var(--font-display);
+  font-size: 22px;
+  color: var(--text);
+  margin-bottom: 8px;
+  line-height: 1.3;
+}
+
+.degree-card__institution {
+  font-size: 14px;
+  color: var(--accent);
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.degree-card__details {
+  font-size: 15px;
+  color: var(--muted);
+  line-height: 1.6;
+  flex-grow: 1;
+}

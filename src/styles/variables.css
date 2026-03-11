@@ -1,0 +1,33 @@
+:root {
+  --bg:       #0a0a0b;
+  --bg-2:     #111113;
+  --border:   rgba(255,255,255,0.08);
+  --text:     #e8e6e1;
+  --muted:    #6b6a67;
+  --accent:   #c8f060;
+  --accent-2: #f06040;
+  
+  --font-display: 'DM Serif Display', Georgia, serif;
+  --font-mono:    'JetBrains Mono', 'Courier New', monospace;
+  --font-body:    'Instrument Sans', sans-serif;
+  
+  --container-width: 1200px;
+  --section-padding: 120px 48px 80px;
+}
+
+@media (max-width: 900px) {
+  :root {
+    --section-padding: 100px 24px 80px;
+  }
+}
+
+:root.light {
+  --bg:       #fcfcfc;
+  --bg-2:     #f4f4f5;
+  --border:   rgba(0,0,0,0.08);
+  --text:     #111113;
+  --muted:    #6b6a67;
+  --accent:   #a3c33b;
+  --accent-2: #e04020;
+}
+
