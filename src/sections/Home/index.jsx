@@ -131,7 +131,7 @@ export default function Home() {
             <Button href="#projects" variant="primary" iconRight={true} icon={<span className="btn-arrow">→</span>}>
               View My Work
             </Button>
-            <Button href="https://drive.google.com/file/d/1aoMFAv68Nb3bSaZv3w0rnJ77lqOGy-Au/view?usp=sharing" variant="outline" icon={<DownloadIcon />} download>
+            <Button href="https://drive.google.com/file/d/1aoMFAv68Nb3bSaZv3w0rnJ77lqOGy-Au/view?usp=sharing" target="_blank" variant="outline" icon={<DownloadIcon />} download>
               Resume
             </Button>
           </div>

@@ -109,7 +109,7 @@ export default function Navbar() {
             ))}
           </ul>
           <div className="mobile-nav-resume" style={{ transitionDelay: '0.6s' }}>
-            <a href="/resume.pdf" target="_blank" className="btn btn--outline" onClick={closeMenu}>
+            <a href="https://drive.google.com/file/d/1aoMFAv68Nb3bSaZv3w0rnJ77lqOGy-Au/view?usp=sharing" target="_blank" className="btn btn--outline" onClick={closeMenu}>
               Resume
             </a>
           </div>

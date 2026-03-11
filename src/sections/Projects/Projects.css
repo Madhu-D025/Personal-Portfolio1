@@ -31,10 +31,21 @@
   border-color: var(--accent);
 }
 
+/* UPDATED GRID */
+
 .projects__grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
   gap: 32px;
+}
+
+/* MOBILE FIX */
+
+@media (max-width: 768px) {
+  .projects__grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
 }
 
 .project-card {
